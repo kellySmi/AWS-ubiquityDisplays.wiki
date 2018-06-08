@@ -27,4 +27,4 @@ awsmobile features
 awsmobile push
 
 ### Architecture Diagram
-![](http://lenamendes.com/ubiqdisplays/architecture.png) 
+![](http://lenamendes.com/ubqdisplays/architecture.png) 
